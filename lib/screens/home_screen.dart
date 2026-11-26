@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../services/audio_service.dart';
 import 'icebreaker_screen.dart';
+import 'important_questions_screen.dart';
 import 'scoreboard_screen.dart';
 import 'splurt_screen.dart';
 import 'would_you_rather_screen.dart';
@@ -71,6 +72,15 @@ class _HomeScreenState extends State<HomeScreen> {
               color: const Color(0xFFFFB13D),
               onTap: () => _openGame(const SplurtScreen()),
               delayMs: 180,
+            ),
+            const SizedBox(height: 16),
+            _buildGameCard(
+              title: 'Important Questions',
+              subtitle: 'The stuff you should really know about each other.',
+              emoji: '❓',
+              color: const Color(0xFF9B6BFF),
+              onTap: () => _openGame(const ImportantQuestionsScreen()),
+              delayMs: 270,
             ),
           ],
         ),
